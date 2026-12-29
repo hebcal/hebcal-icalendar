@@ -1,6 +1,6 @@
 {
   "name": "@hebcal/icalendar",
-  "version": "7.0.7",
+  "version": "7.1.0",
   "author": "Michael J. Radwin (https://github.com/mjradwin)",
   "keywords": [
     "ical",
@@ -16,7 +16,7 @@
     ".": "./dist/icalendar.js"
   },
   "engines": {
-    "node": ">= 20"
+    "node": ">= 24"
   },
   "files": [
     "dist"
@@ -30,10 +30,10 @@
   },
   "homepage": "https://hebcal.github.io/api/icalendar/",
   "dependencies": {
-    "@hebcal/core": "^6.14.4",
-    "@hebcal/hdate": "^0.23.1",
+    "@hebcal/core": "^7.0.0",
+    "@hebcal/hdate": "^0.24.0",
     "@hebcal/murmurhash3": "^1.0.0",
-    "@hebcal/rest-api": "^7.3.1"
+    "@hebcal/rest-api": "^7.4.0"
   },
   "scripts": {
     "build:version": "node ./version.js package.json src/pkgVersion.ts",
@@ -49,11 +49,11 @@
   },
   "license": "BSD-2-Clause",
   "devDependencies": {
-    "@hebcal/learning": "^6.12.2",
-    "@types/node": "26.6.5",
-    "oxlint": "^1.88.0",
-    "prettier": "^3.9.10",
-    "typescript": "^7.0.2",
-    "vitest": "^5.0.4"
+    "@hebcal/learning": "^6.14.0",
+    "@types/node": "26.6.12",
+    "oxlint": "^1.100.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
