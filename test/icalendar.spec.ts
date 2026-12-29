@@ -3,7 +3,6 @@ import {expect, test} from 'vitest';
 import {
   HebrewCalendar,
   Location,
-  HDate,
   Event,
   flags,
   ParshaEvent,
@@ -12,6 +11,7 @@ import {
   HebrewDateEvent,
   OmerEvent,
 } from '@hebcal/core';
+import {HDate} from '@hebcal/hdate';
 import '@hebcal/learning';
 import {
   ICalOptions,

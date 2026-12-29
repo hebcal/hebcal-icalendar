@@ -1,7 +1,7 @@
 import type {Event} from '@hebcal/core/dist/esm/event';
 import type {TimedEvent} from '@hebcal/core/dist/esm/TimedEvent';
 import type {CalOptions} from '@hebcal/core/dist/esm/CalOptions';
-import {Locale} from '@hebcal/core/dist/esm/locale';
+import {Locale} from '@hebcal/hdate';
 import {murmur32HexSync} from '@hebcal/murmurhash3';
 import {pad2, pad4, isDate} from '@hebcal/hdate';
 import {
